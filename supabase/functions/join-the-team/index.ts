@@ -25,8 +25,8 @@ Deno.serve(async (req) => {
     const encodingModule = await import("jsr:@std/encoding@1/base64");
     const decodeBase64 = encodingModule.decode ?? encodingModule.decodeBase64;
 
-    const SMTP_USER = "notifications@marzi.life";
-    const SMTP_PASS = "Notify@domain";
+    const SMTP_USER = Deno.env.get("SMTP_USER") ?? "";
+    const SMTP_PASS = Deno.env.get("SMTP_PASS") ?? "";
 
     const {
       name,

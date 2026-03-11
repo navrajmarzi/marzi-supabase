@@ -3,8 +3,8 @@ import nodemailer from "npm:nodemailer@6.9.16";
 
 const SMTP_HOST = "smtp.office365.com";
 const SMTP_PORT = 587;
-const SMTP_USER = "notifications@marzi.life";
-const SMTP_PASS = "Notify@domain";
+const SMTP_USER = Deno.env.get("SMTP_USER") ?? "";
+const SMTP_PASS = Deno.env.get("SMTP_PASS") ?? "";
 const RECIPIENT = "holidays@marzi.life";
 
 const corsHeaders = {
