@@ -1,0 +1,15 @@
+{
+  "name": "cmd",
+  "private": true,
+  "scripts": {
+    "deploy": "bun run deploy.ts",
+    "deploy:all": "bun run deploy.ts --all",
+    "list": "bun run deploy.ts --list"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
